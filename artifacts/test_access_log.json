@@ -1,0 +1,23 @@
+[
+  {
+    "fecha": "2026-11-27T15:01:13",
+    "etapa": "evaluacion_prueba",
+    "uso": "métricas de la política congelada, benchmarks y líneas base (única evaluación)",
+    "config_congelada": "config_congelada.json",
+    "sha256_config": "db59503760f414067d46539b8e2d7b314bc11808c3f0779747832a4778b1703a"
+  },
+  {
+    "fecha": "2026-11-27T15:01:36",
+    "etapa": "fallas_produccion_3.10",
+    "uso": "re-ejecución de la política congelada bajo escenarios; no se usa para decidir nada",
+    "config_congelada": "config_congelada.json",
+    "sha256_config": "db59503760f414067d46539b8e2d7b314bc11808c3f0779747832a4778b1703a"
+  },
+  {
+    "fecha": "2026-11-27T15:02:25",
+    "etapa": "sensibilidad_intrabarra_posterior",
+    "uso": "stop_first vs tp_first con k = [1.0, 2.0, 3.5] ATR; análisis posterior, no se usa para decidir",
+    "config_congelada": "config_congelada.json",
+    "sha256_config": "db59503760f414067d46539b8e2d7b314bc11808c3f0779747832a4778b1703a"
+  }
+]

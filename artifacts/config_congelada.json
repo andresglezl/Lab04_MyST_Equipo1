@@ -1,0 +1,160 @@
+{
+  "fecha": "2026-11-27T15:01:13",
+  "modo_rapido": false,
+  "criterio": "max Sharpe medio en validaci\u00f3n entre semillas (desempate: retorno total medio)",
+  "algoritmo_principal": "DQN",
+  "folds": {
+    "1": {
+      "DQN": {
+        "tenencia": "H24_k3.5",
+        "learning_rate": 0.0001,
+        "config_env": {
+          "horizonte": 24,
+          "k_sl": 3.5,
+          "k_tp": 3.5
+        },
+        "sharpe_val_medio": -1.492891081951813,
+        "semilla_representativa": 2,
+        "modelos": {
+          "4": "artifacts\\models\\fold_1\\f1_malla_DQN_H24_k3.5_lr0.0001_base_s4.zip",
+          "1": "artifacts\\models\\fold_1\\f1_malla_DQN_H24_k3.5_lr0.0001_base_s1.zip",
+          "2": "artifacts\\models\\fold_1\\f1_malla_DQN_H24_k3.5_lr0.0001_base_s2.zip",
+          "0": "artifacts\\models\\fold_1\\f1_malla_DQN_H24_k3.5_lr0.0001_base_s0.zip",
+          "3": "artifacts\\models\\fold_1\\f1_malla_DQN_H24_k3.5_lr0.0001_base_s3.zip"
+        }
+      },
+      "PPO": {
+        "tenencia": "H24_k3.5",
+        "learning_rate": 0.0003,
+        "config_env": {
+          "horizonte": 24,
+          "k_sl": 3.5,
+          "k_tp": 3.5
+        },
+        "sharpe_val_medio": -2.126142346473756,
+        "semilla_representativa": 4,
+        "modelos": {
+          "1": "artifacts\\models\\fold_1\\f1_ppo_PPO_H24_k3.5_lr0.0003_base_s1.zip",
+          "3": "artifacts\\models\\fold_1\\f1_ppo_PPO_H24_k3.5_lr0.0003_base_s3.zip",
+          "4": "artifacts\\models\\fold_1\\f1_ppo_PPO_H24_k3.5_lr0.0003_base_s4.zip",
+          "0": "artifacts\\models\\fold_1\\f1_ppo_PPO_H24_k3.5_lr0.0003_base_s0.zip",
+          "2": "artifacts\\models\\fold_1\\f1_ppo_PPO_H24_k3.5_lr0.0003_base_s2.zip"
+        }
+      }
+    },
+    "2": {
+      "DQN": {
+        "tenencia": "H24_k3.5",
+        "learning_rate": 0.0001,
+        "config_env": {
+          "horizonte": 24,
+          "k_sl": 3.5,
+          "k_tp": 3.5
+        },
+        "sharpe_val_medio": -0.052861172446195905,
+        "semilla_representativa": 3,
+        "modelos": {
+          "0": "artifacts\\models\\fold_2\\f2_malla_DQN_H24_k3.5_lr0.0001_base_s0.zip",
+          "1": "artifacts\\models\\fold_2\\f2_malla_DQN_H24_k3.5_lr0.0001_base_s1.zip",
+          "3": "artifacts\\models\\fold_2\\f2_malla_DQN_H24_k3.5_lr0.0001_base_s3.zip",
+          "4": "artifacts\\models\\fold_2\\f2_malla_DQN_H24_k3.5_lr0.0001_base_s4.zip",
+          "2": "artifacts\\models\\fold_2\\f2_malla_DQN_H24_k3.5_lr0.0001_base_s2.zip"
+        }
+      },
+      "PPO": {
+        "tenencia": "H24_k3.5",
+        "learning_rate": 0.0003,
+        "config_env": {
+          "horizonte": 24,
+          "k_sl": 3.5,
+          "k_tp": 3.5
+        },
+        "sharpe_val_medio": 0.05872255350219859,
+        "semilla_representativa": 3,
+        "modelos": {
+          "1": "artifacts\\models\\fold_2\\f2_ppo_PPO_H24_k3.5_lr0.0003_base_s1.zip",
+          "0": "artifacts\\models\\fold_2\\f2_ppo_PPO_H24_k3.5_lr0.0003_base_s0.zip",
+          "3": "artifacts\\models\\fold_2\\f2_ppo_PPO_H24_k3.5_lr0.0003_base_s3.zip",
+          "2": "artifacts\\models\\fold_2\\f2_ppo_PPO_H24_k3.5_lr0.0003_base_s2.zip",
+          "4": "artifacts\\models\\fold_2\\f2_ppo_PPO_H24_k3.5_lr0.0003_base_s4.zip"
+        }
+      }
+    },
+    "3": {
+      "DQN": {
+        "tenencia": "H24_k3.5",
+        "learning_rate": 0.0001,
+        "config_env": {
+          "horizonte": 24,
+          "k_sl": 3.5,
+          "k_tp": 3.5
+        },
+        "sharpe_val_medio": 0.8965672162458436,
+        "semilla_representativa": 3,
+        "modelos": {
+          "4": "artifacts\\models\\fold_3\\f3_malla_DQN_H24_k3.5_lr0.0001_base_s4.zip",
+          "2": "artifacts\\models\\fold_3\\f3_malla_DQN_H24_k3.5_lr0.0001_base_s2.zip",
+          "3": "artifacts\\models\\fold_3\\f3_malla_DQN_H24_k3.5_lr0.0001_base_s3.zip",
+          "0": "artifacts\\models\\fold_3\\f3_malla_DQN_H24_k3.5_lr0.0001_base_s0.zip",
+          "1": "artifacts\\models\\fold_3\\f3_malla_DQN_H24_k3.5_lr0.0001_base_s1.zip"
+        }
+      },
+      "PPO": {
+        "tenencia": "H24_k3.5",
+        "learning_rate": 0.0003,
+        "config_env": {
+          "horizonte": 24,
+          "k_sl": 3.5,
+          "k_tp": 3.5
+        },
+        "sharpe_val_medio": -0.7390538310281428,
+        "semilla_representativa": 0,
+        "modelos": {
+          "3": "artifacts\\models\\fold_3\\f3_ppo_PPO_H24_k3.5_lr0.0003_base_s3.zip",
+          "2": "artifacts\\models\\fold_3\\f3_ppo_PPO_H24_k3.5_lr0.0003_base_s2.zip",
+          "0": "artifacts\\models\\fold_3\\f3_ppo_PPO_H24_k3.5_lr0.0003_base_s0.zip",
+          "1": "artifacts\\models\\fold_3\\f3_ppo_PPO_H24_k3.5_lr0.0003_base_s1.zip",
+          "4": "artifacts\\models\\fold_3\\f3_ppo_PPO_H24_k3.5_lr0.0003_base_s4.zip"
+        }
+      }
+    },
+    "4": {
+      "DQN": {
+        "tenencia": "H24_k3.5",
+        "learning_rate": 0.0005,
+        "config_env": {
+          "horizonte": 24,
+          "k_sl": 3.5,
+          "k_tp": 3.5
+        },
+        "sharpe_val_medio": -0.8787329803614746,
+        "semilla_representativa": 0,
+        "modelos": {
+          "3": "artifacts\\models\\fold_4\\f4_malla_DQN_H24_k3.5_lr0.0005_base_s3.zip",
+          "4": "artifacts\\models\\fold_4\\f4_malla_DQN_H24_k3.5_lr0.0005_base_s4.zip",
+          "0": "artifacts\\models\\fold_4\\f4_malla_DQN_H24_k3.5_lr0.0005_base_s0.zip",
+          "1": "artifacts\\models\\fold_4\\f4_malla_DQN_H24_k3.5_lr0.0005_base_s1.zip",
+          "2": "artifacts\\models\\fold_4\\f4_malla_DQN_H24_k3.5_lr0.0005_base_s2.zip"
+        }
+      },
+      "PPO": {
+        "tenencia": "H24_k3.5",
+        "learning_rate": 0.0003,
+        "config_env": {
+          "horizonte": 24,
+          "k_sl": 3.5,
+          "k_tp": 3.5
+        },
+        "sharpe_val_medio": -1.5918194335183165,
+        "semilla_representativa": 4,
+        "modelos": {
+          "0": "artifacts\\models\\fold_4\\f4_ppo_PPO_H24_k3.5_lr0.0003_base_s0.zip",
+          "2": "artifacts\\models\\fold_4\\f4_ppo_PPO_H24_k3.5_lr0.0003_base_s2.zip",
+          "4": "artifacts\\models\\fold_4\\f4_ppo_PPO_H24_k3.5_lr0.0003_base_s4.zip",
+          "3": "artifacts\\models\\fold_4\\f4_ppo_PPO_H24_k3.5_lr0.0003_base_s3.zip",
+          "1": "artifacts\\models\\fold_4\\f4_ppo_PPO_H24_k3.5_lr0.0003_base_s1.zip"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "fold": 3,
+  "semilla": 3,
+  "pico": "2025-01-20 08:00:00",
+  "valle": "2025-12-31 15:00:00",
+  "drawdown": -0.4615747308796918,
+  "retorno_btc_en_periodo": -0.18801733862469172,
+  "operaciones_en_periodo": 138,
+  "stops_en_periodo": 40,
+  "pnl_neto_en_periodo": -41942.68007868936
+}

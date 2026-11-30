@@ -1,0 +1,24 @@
+{
+  "filas_crudas": 75588,
+  "unix_13_digitos": 74916,
+  "unix_16_digitos": 672,
+  "filas_duplicadas": 1012,
+  "timestamps_duplicados": 506,
+  "rango_duplicados": [
+    "2025-02-12 01:00:00",
+    "2025-03-11 23:00:00"
+  ],
+  "barras_unicas": 75082,
+  "registros_pdf": 75558,
+  "diferencia_vs_pdf": -476,
+  "horas_en_rejilla": 76196,
+  "horas_faltantes": 1114,
+  "numero_huecos": 376,
+  "hueco_maximo_horas": 146.0,
+  "huecos_mayores_24h": 12,
+  "barras_fuera_de_hora_exacta": 43,
+  "barras_volumen_cero": 4,
+  "barras_ohlc_inconsistentes": 0,
+  "inicio": "2017-08-17 04:00:00",
+  "fin": "2026-04-26 23:00:00"
+}

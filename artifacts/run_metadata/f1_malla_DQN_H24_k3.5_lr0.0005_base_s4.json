@@ -1,0 +1,73 @@
+{
+  "fold": 1,
+  "algoritmo": "DQN",
+  "semilla": 4,
+  "pasos": 100000,
+  "learning_rate": 0.0005,
+  "config_env": {
+    "horizonte": 24,
+    "k_sl": 3.5,
+    "k_tp": 3.5,
+    "costo": 0.00125,
+    "slippage": 0.0,
+    "intrabar": "stop_first",
+    "recompensa": "terminal",
+    "permitir_cortos": false,
+    "retraso_obs": 0,
+    "fraccion": 1.0,
+    "capital_inicial": 100000.0,
+    "gamma": 0.99,
+    "largo_episodio": 720
+  },
+  "hiperparametros_fijos": {
+    "buffer_size": 50000,
+    "learning_starts": 1000,
+    "batch_size": 64,
+    "train_freq": 4,
+    "target_update_interval": 1000,
+    "exploration_fraction": 0.3,
+    "exploration_final_eps": 0.05,
+    "policy_kwargs": {
+      "net_arch": [
+        64,
+        64
+      ]
+    }
+  },
+  "columnas": [
+    "ret_1h",
+    "ret_4h",
+    "ret_12h",
+    "ret_24h",
+    "ret_72h",
+    "vol_24h",
+    "vol_168h",
+    "atr_14_rel",
+    "rango_hl",
+    "volumen_z",
+    "trades_z",
+    "gap_horas",
+    "hora_sin",
+    "hora_cos",
+    "dia_sin",
+    "dia_cos",
+    "kf_mu",
+    "kf_std",
+    "kf_z",
+    "ewma_vol"
+  ],
+  "versiones": {
+    "python": "3.12.4",
+    "stable_baselines3": "2.9.2",
+    "gymnasium": "1.4.0",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1"
+  },
+  "fecha": "2026-11-27T14:22:26",
+  "duracion_s": 68.7,
+  "nombre": "f1_malla_DQN_H24_k3.5_lr0.0005_base_s4",
+  "experimento": "malla",
+  "variante": "base",
+  "ruta_modelo": "artifacts\\models\\fold_1\\f1_malla_DQN_H24_k3.5_lr0.0005_base_s4.zip"
+}

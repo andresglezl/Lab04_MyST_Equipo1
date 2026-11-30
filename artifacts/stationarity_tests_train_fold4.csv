@@ -1,0 +1,25 @@
+serie,adf_pvalor,kpss_pvalor,conclusion
+precio,0.9825293093266213,0.01,no estacionaria
+log precio,0.9306675509351836,0.01,no estacionaria
+retorno 1h,0.0,0.1,estacionaria
+retorno² 1h,0.0,0.012994511151479347,estacionaria con dudas (KPSS rechaza)
+ret_1h,0.0,0.1,estacionaria
+ret_4h,0.0,0.1,estacionaria
+ret_12h,0.0,0.1,estacionaria
+ret_24h,3.7893361648175444e-29,0.1,estacionaria
+ret_72h,3.307866053528153e-23,0.1,estacionaria
+vol_24h,7.290617287257137e-22,0.01,estacionaria con dudas (KPSS rechaza)
+vol_168h,3.22318110523664e-07,0.01,estacionaria con dudas (KPSS rechaza)
+atr_14_rel,5.05063748321459e-25,0.01,estacionaria con dudas (KPSS rechaza)
+rango_hl,2.9159787574532705e-24,0.01,estacionaria con dudas (KPSS rechaza)
+volumen_z,2.1421953698349678e-28,0.1,estacionaria
+trades_z,3.477799018034263e-27,0.1,estacionaria
+gap_horas,0.0,0.1,estacionaria
+hora_sin,0.0,0.1,estacionaria
+hora_cos,0.0,0.1,estacionaria
+dia_sin,0.0,0.1,estacionaria
+dia_cos,0.0,0.1,estacionaria
+kf_mu,4.9958560441291116e-14,0.0376859756490822,estacionaria con dudas (KPSS rechaza)
+kf_std,3.260190998794208e-11,0.01,estacionaria con dudas (KPSS rechaza)
+kf_z,1.9510129050561555e-15,0.043444807251446775,estacionaria con dudas (KPSS rechaza)
+ewma_vol,2.6969356155953816e-25,0.01,estacionaria con dudas (KPSS rechaza)
