@@ -1,0 +1,12 @@
+# Entorno virtual y cachés de Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Lineamientos del curso (material del profesor, no se versiona)
+_referencia/
+
+# Temporales de construcción de los PDF y logs
+docs/_armado_*/
+*.log
